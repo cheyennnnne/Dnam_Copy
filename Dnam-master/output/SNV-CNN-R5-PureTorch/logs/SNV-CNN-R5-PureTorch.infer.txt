@@ -1,0 +1,9 @@
+﻿=== Overall ===
+n=3709
+mse=0.233432
+pearson=0.036479
+
+=== Per Chrom ===
+chr20	n=1665	mse=0.227503	pearson=0.059147
+chr21	n=625	mse=0.218335	pearson=0.038762
+chr22	n=1419	mse=0.247040	pearson=0.007796

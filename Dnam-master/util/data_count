@@ -1,0 +1,33 @@
+/home/cy/miniconda3/envs/dnam/bin/python /data/cy/2510/Dnam/util/dataset_count.py
+[INFO] 找到 22 个 .pt 文件。开始并行统计...
+Counting: 100%|█████████████████████████████████████████████████████| 22/22 [00:02<00:00,  8.59it/s]
+
+--- 📝 文件样本数统计 ---
+  ../dataset/pytorch/test/chr20.pt: 1665 样本
+  ../dataset/pytorch/test/chr21.pt: 625 样本
+  ../dataset/pytorch/test/chr22.pt: 1419 样本
+  ../dataset/pytorch/train/chr1.pt: 6481 样本
+  ../dataset/pytorch/train/chr10.pt: 2238 样本
+  ../dataset/pytorch/train/chr11.pt: 3457 样本
+  ../dataset/pytorch/train/chr12.pt: 2596 样本
+  ../dataset/pytorch/train/chr13.pt: 1074 样本
+  ../dataset/pytorch/train/chr14.pt: 1948 样本
+  ../dataset/pytorch/train/chr15.pt: 1858 样本
+  ../dataset/pytorch/train/chr16.pt: 3065 样本
+  ../dataset/pytorch/train/chr17.pt: 3106 样本
+  ../dataset/pytorch/train/chr18.pt: 828 样本
+  ../dataset/pytorch/train/chr19.pt: 4813 样本
+  ../dataset/pytorch/train/chr2.pt: 3921 样本
+  ../dataset/pytorch/train/chr3.pt: 3321 样本
+  ../dataset/pytorch/train/chr4.pt: 2205 样本
+  ../dataset/pytorch/train/chr5.pt: 2592 样本
+  ../dataset/pytorch/train/chr6.pt: 3046 样本
+  ../dataset/pytorch/train/chr7.pt: 2696 样本
+  ../dataset/pytorch/train/chr8.pt: 2167 样本
+  ../dataset/pytorch/train/chr9.pt: 2674 样本
+
+--- 📊 汇总 ---
+总文件数: 22
+总样本数: 57795
+
+进程已结束，退出代码为 0
